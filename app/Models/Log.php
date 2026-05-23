@@ -1,0 +1,14 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Log extends Model
+{
+    protected $fillable = ['action', 'details'];
+
+    protected $casts = [
+        'details' => 'array',
+    ];
+}
